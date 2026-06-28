@@ -1,0 +1,9 @@
+Lo más importante para un desarrollador es saber que Git no es solo una herramienta para guardar código, sino
+el verdadero diario de vida de un proyecto de software. Mantener un registro de cambios con Git es fundamental porque 
+te da un control total y absoluto sobre la evolución de tu aplicación, permitiéndote programar sin miedo a romper nada.
+Primero, funciona como una máquina del tiempo: si escribes un código que daña todo el proyecto, no hay drama, porque con
+un comando vuelves exactamente al punto donde todo funcionaba a la perfección. Segundo, te permite trabajar en equipo
+sin que sea un caos, varias personas pueden meterle mano al mismo archivo al mismo tiempo en ramas separadas y luego fusionar
+todo de forma inteligente sin pisarse los cables. Además, cada cambio queda registrado con el nombre de quién lo hizo y por qué, lo 
+que ahorra horas de frustración intentando adivinar de dónde salió un error. En resumen, usar Git para registrar tus
+cambios es pura tranquilidad, orden y profesionalismo para que tu proyecto crezca de forma segura y sin dolores de cabeza.

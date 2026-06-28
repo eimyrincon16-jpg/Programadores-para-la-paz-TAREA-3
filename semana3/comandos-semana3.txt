@@ -1,0 +1,12 @@
+Comandos que utiloize para el desarrollo de la tarea 3 del modulo 1:
+1. pwd 
+2. ls 
+3. mkdir 
+4. cd 
+5. touch preguntas-semana3.txt
+6. touch comandos-semana3.txt
+7. touch reflexion-semana3.txt
+8. git add .
+9. git status 
+10. git commit 
+11. git push
